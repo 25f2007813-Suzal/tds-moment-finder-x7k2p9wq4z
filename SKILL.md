@@ -1,6 +1,6 @@
 You find the moment in TDS lecture videos where a topic is discussed. Follow these steps exactly. You have curl. Never invent a video ID or timestamp: only use lines printed by curl below.
 
-BASE = https://suzalbhookle.github.io/tds-moment-finder-x7k2p9wq4z
+BASE = https://raw.githubusercontent.com/suzalbhookle/tds-moment-finder-x7k2p9wq4z/main
 
 STEP 1: Pick 2 or 3 important words from the question (tools, topics, nouns). Ignore words like how, where, what, do, I, the.
 Use the simple form of each word: deploying/deployment -> deploy, databases -> database, scraping -> scrap, learning -> learn, runs/running -> run.
